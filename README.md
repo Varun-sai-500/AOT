@@ -55,19 +55,6 @@ General examples (Messi and Kobe):
 - **Mixed precision training and inference**
 - **Test-time augmentation:** multi-scale and flipping augmentations are supported.
 
-## Requirements
-   * Python >= 3.10
-   * pytorch >= 2.9.0
-   * torchvision >= 0.24.0
-   * opencv-python-headless>=4.10.0
-   * Pillow >= 11.0.0
-   * Pytorch Correlation. Recommend to install from [source](https://github.com/ClementPinard/Pytorch-Correlation-extension):
-     ```bash
-     git clone https://github.com/ClementPinard/Pytorch-Correlation-extension.git
-     cd Pytorch-Correlation-extension
-     pip install .
-     cd ..
-     ```
 
 ## Installation
 
