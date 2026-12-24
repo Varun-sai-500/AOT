@@ -275,7 +275,7 @@ def cvt_custom():
       index       -- already uint8 object IDs, copied as-is
 
     Usage:
-      python3 unify_pretrain_dataset.py \\
+      python3 unify_datasets.py \\
           --name MyDataset \\
           --src  /path/to/raw/dataset \\
           --dst  /path/to/unified \\
